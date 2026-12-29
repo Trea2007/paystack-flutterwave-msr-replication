@@ -1,0 +1,101 @@
+{
+ "P1": {
+  "counts": {
+   "present": 25,
+   "partial": 1,
+   "na": 6,
+   "absent": 1
+  },
+  "n": 27,
+  "present": 25,
+  "pct": 92.6,
+  "ci": [
+   76.6,
+   97.9
+  ]
+ },
+ "P2": {
+  "counts": {
+   "present": 29,
+   "absent": 4
+  },
+  "n": 33,
+  "present": 29,
+  "pct": 87.9,
+  "ci": [
+   72.7,
+   95.2
+  ]
+ },
+ "P3": {
+  "counts": {
+   "absent": 20,
+   "present": 11,
+   "partial": 2
+  },
+  "n": 33,
+  "present": 11,
+  "pct": 33.3,
+  "ci": [
+   19.8,
+   50.4
+  ]
+ },
+ "P4": {
+  "counts": {
+   "present": 24,
+   "absent": 9
+  },
+  "n": 33,
+  "present": 24,
+  "pct": 72.7,
+  "ci": [
+   55.8,
+   84.9
+  ]
+ },
+ "P5": {
+  "counts": {
+   "present": 19,
+   "absent": 6,
+   "unclear": 8
+  },
+  "n": 33,
+  "present": 19,
+  "pct": 57.6,
+  "ci": [
+   40.8,
+   72.8
+  ]
+ },
+ "main_risk": {
+  "k": 2,
+  "n": 33,
+  "pct": 6.1,
+  "ci": [
+   1.7,
+   19.6
+  ]
+ },
+ "gateway": {
+  "paystack": 25,
+  "flutterwave": 2,
+  "both": 6
+ },
+ "language": {
+  "TypeScript": 14,
+  "JavaScript": 10,
+  "Kotlin": 1,
+  "Python": 1,
+  "": 1,
+  "PHP": 3,
+  "C#": 2,
+  "Go": 1
+ },
+ "year": {
+  "2024": 1,
+  "2025": 1,
+  "2026": 31
+ },
+ "allfive": 5
+}
