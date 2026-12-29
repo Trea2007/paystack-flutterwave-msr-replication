@@ -10,7 +10,13 @@
 | analysis.py | Computes the percentages and 95% Wilson confidence intervals from coding_results.csv |
 | results_summary.json | Output of analysis.py |
 | coding_second_pass_check.json | Second line-by-line review of 12 sampled projects: first and second codes, agreement and kappa |
+| human_checks/screening_check_round1.csv | First blind screening check by the first author (24 projects): their decision, the screening decision, agreement |
+| human_checks/screening_round2_sample.json | Seed (20261228) and study numbers of the second screening sample |
+| human_checks/screening_check_round2.json | Second blind screening check (24 projects): sample number, study number, first author's decision, screening decision |
+| human_checks/coding_check_first_author.json | First author's blind coding of 12 projects (two could not be opened), the existing codes, agreement and kappa |
+
+Percentages leave out projects coded not applicable (na) or unclear for a check, as the study protocol requires.
 
 Projects are identified only by study number (R0001 to R0402). The list linking study numbers to repository
-names is withheld so that projects with weaknesses are not named; it is available from the authors on request.
+names and frozen commits is withheld so that projects with weaknesses are not named; it is available from the authors on request.
 Running collect_data.py on a later date will return different repositories, because GitHub changes over time.
