@@ -9,6 +9,7 @@
 | coding_results.csv | Codes for checks P1 to P5 and the main risk outcome for the 33 included projects |
 | analysis.py | Computes the percentages and 95% Wilson confidence intervals from coding_results.csv |
 | results_summary.json | Output of analysis.py |
+| coding_second_pass_check.json | Second line-by-line review of 12 sampled projects: first and second codes, agreement and kappa |
 
 Projects are identified only by study number (R0001 to R0402). The list linking study numbers to repository
 names is withheld so that projects with weaknesses are not named; it is available from the authors on request.
